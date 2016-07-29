@@ -1,6 +1,6 @@
 ## Overview
 
-Whats included in the x64dbg Plugin SDK (x86) Package:
+Whats included in the x64dbg Plugin SDK (x86) package:
 
 * Masm32 version of the x64dbg Plugin SDK found in the pluginsdk folder
 * RadASM testplugin project and files as a working example of how to use the x64dbg Plugin SDK
