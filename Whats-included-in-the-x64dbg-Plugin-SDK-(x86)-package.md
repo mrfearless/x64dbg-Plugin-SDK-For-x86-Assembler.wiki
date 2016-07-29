@@ -12,14 +12,14 @@ Whats included in the x64dbg Plugin SDK (x86) package:
 The files that comprise this version of the x64dbg Plugin SDK For x86 Assembler are:
 
 * `pluginsdk\include\x64dbgpluginsdk.inc` - _Main include file - see below on how to use._
-* `pluginsdk\include\x32dbg.inc` - _x32dbg masm style include converted from x64dbg source files_
-* `pluginsdk\include\x32bridge.inc` - _x32bridge masm style include converted from x64dbg bridgemain.h_
+* `pluginsdk\include\x32dbg.inc` - _x32dbg masm style include from x64dbg source files_
+* `pluginsdk\include\x32bridge.inc` - _x32bridge masm style include from x64dbg bridgemain.h_
 * `pluginsdk\include\dbghelp_x86.inc` - _dbghelp_x86 masm style include_
-* `pluginsdk\include\TitanEngine_x86.inc` - _TitanEngine masm style include converted from TitanEngine.h_
-* `pluginsdk\lib\x32dbg.lib` - _x32dbg library from the x64dbg source for x32dbg.dll_
-* `pluginsdk\lib\x32bridge.lib` - _x32bridge library from the x64dbg source for x32bridge.dll_
-* `pluginsdk\lib\dbghelp_x86.lib` - _dbghelp_x86 library from x64dbg source for dbghelp.dll_
-* `pluginsdk\lib\TitanEngine_x86.lib` - _TitanEngine library from the x64dbg source for TitanEngine.dll_
+* `pluginsdk\include\TitanEngine_x86.inc` - _TitanEngine masm style include from TitanEngine.h_
+* `pluginsdk\lib\x32dbg.lib` - _x32dbg library from the x64dbg's x32dbg.dll_
+* `pluginsdk\lib\x32bridge.lib` - _x32bridge library from the x64dbg's x32bridge.dll_
+* `pluginsdk\lib\dbghelp_x86.lib` - _dbghelp_x86 library from x64dbg's dbghelp.dll_
+* `pluginsdk\lib\TitanEngine_x86.lib` - _TitanEngine library from x64dbg's TitanEngine.dll_
 
 ## Extras
 
