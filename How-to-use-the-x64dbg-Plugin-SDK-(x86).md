@@ -28,7 +28,7 @@ Alternatively you can use the included template to easily create a x32dbg plugin
 
 * Copy the `template\x32dbg_plugin.tpl` file to your `RadASM\Masm\Templates` folder.
 * Open RadASM and choose a new project.
-* Choose assembler type as `masm` (which requires you to have the Masm32 SDK package and steps above are completed)
+* Choose assembler type as `masm` (which requires you to have the [Masm32 SDK package](http://www.masm32.com/masmdl.htm) and steps above are completed)
 * Choose the project name and folder.
 * Specify project as a `dll` (dynamic link library) type .
 * Select 'x32dbg plugin' as the project template to use and allow it to create & setup a ready to run barebones x32dbg plugin.
